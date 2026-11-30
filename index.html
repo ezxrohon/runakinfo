@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#071426">
+  <title>RUNAK INFO — Utility Dashboard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="glow glow-a"></div><div class="glow glow-b"></div>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-mark">R</span><span>RUNAK<span class="blue"> INFO</span><small>UTILITY & INFORMATION HUB</small></span></a>
+    <div class="top-right"><span class="status-dot"></span> SYSTEM ONLINE <span class="version">V1.0</span></div>
+  </header>
+  <main class="wrap">
+    <section class="hero">
+      <div class="eyebrow"><span></span> ONE DASHBOARD. MANY TOOLS.</div>
+      <h1>Information,<br><span class="gradient">without the noise.</span></h1>
+      <p class="hero-copy">A clean collection of useful public-data tools, gaming lookups, discovery and live cricket.</p>
+      <div class="hero-meta"><span>⚡ Fast API access</span><span>◈ Simple interface</span><span>▣ Mobile ready</span></div>
+    </section>
+    <section class="section-head"><div><p class="eyebrow">TOOL DIRECTORY</p><h2>Explore tools</h2></div><div class="search-wrap"><span>⌕</span><input id="filter" placeholder="Search tools..." aria-label="Search tools"></div></section>
+    <section class="grid" id="toolGrid">
+      <button class="tool-card" data-tool="weather"><span class="icon">☁</span><span class="tag">WEATHER</span><h3>Weather Forecast</h3><p>Current conditions and a 5-day forecast by city.</p><span class="card-foot">Open tool <b>↗</b></span></button>
+      <button class="tool-card" data-tool="bgmi"><span class="icon">🎮</span><span class="tag">GAMING</span><h3>BGMI Player</h3><p>Look up public player details using a BGMI UID.</p><span class="card-foot">Open tool <b>↗</b></span></button>
+      <button class="tool-card" data-tool="freefire"><span class="icon">🔥</span><span class="tag">GAMING</span><h3>Free Fire Player</h3><p>Find public game profile details using a player UID.</p><span class="card-foot">Open tool <b>↗</b></span></button>
+      <button class="tool-card" data-tool="ip"><span class="icon">◎</span><span class="tag">NETWORK</span><h3>IP Information</h3><p>Basic public IP and approximate network information.</p><span class="card-foot">Open tool <b>↗</b></span></button>
+      <button class="tool-card" data-tool="pinterest"><span class="icon">▧</span><span class="tag">DISCOVERY</span><h3>Pinterest Search</h3><p>Search publicly available image and pin results.</p><span class="card-foot">Open tool <b>↗</b></span></button>
+      <button class="tool-card" data-tool="live"><span class="icon">🏏</span><span class="tag">CRICKET</span><h3>Live Matches</h3><p>Browse current cricket match listings.</p><span class="card-foot">Open tool <b>↗</b></span></button>
+      <button class="tool-card" data-tool="cricket-search"><span class="icon">⌕</span><span class="tag">CRICKET</span><h3>Match Search</h3><p>Search matches by team or country code.</p><span class="card-foot">Open tool <b>↗</b></span></button>
+      <button class="tool-card" data-tool="player"><span class="icon">♙</span><span class="tag">CRICKET</span><h3>Player Search</h3><p>Find public cricket player profile information.</p><span class="card-foot">Open tool <b>↗</b></span></button>
+    </section>
+    <section class="panel" id="runner">
+      <div class="panel-top"><div><p class="eyebrow">API CONSOLE</p><h2 id="panelTitle">Choose a tool</h2></div><button class="close" id="closePanel" aria-label="Close">×</button></div>
+      <p class="panel-desc" id="panelDesc">Select any tool above to get started.</p>
+      <form id="lookupForm" class="lookup-form">
+        <label id="inputLabel" for="query">Search value</label>
+        <div class="input-row"><input id="query" autocomplete="off" placeholder="Enter a value..." required><button type="submit" id="submitBtn">Run tool <span>→</span></button></div>
+      </form>
+      <div class="result-head"><span>RESPONSE</span><button id="copyBtn" disabled>Copy JSON</button></div>
+      <pre id="output" class="output"><span class="muted">Your API response will appear here.</span></pre>
+      <p class="notice">Use only information you are authorized to access. IP results are approximate and should not be used to identify or locate a person.</p>
+    </section>
+    <footer><div class="footer-brand">RUNAK <span>INFO</span></div><p>Developed by <b>roh4n × runak</b> · @Rohon_x04</p><small>Independent utility dashboard. Third-party API availability and accuracy may vary.</small></footer>
+  </main>
+  <script src="/app.js"></script>
+</body></html>
